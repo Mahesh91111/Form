@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        padding: 0px;
+        margin: 0px;
+        box-sizing: border-box;
+      }
+      body {
+        background-color: black;
+        color: white;
+      }
+      h1 {
+        border: 5px solid;
+        width: 500px;
+        margin: 10px auto;
+        border-radius: 15px;
+        text-align: center;
+        padding: 10px 5px;
+        background-color: rgb(194, 142, 142);
+        color: rgb(224, 213, 213);
+        box-shadow: 5px 7px 10px red;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      fieldset {
+        border: 5px solid;
+        border-radius: 15px;
+        margin: 10px auto;
+        width: 500px;
+        padding: 10px 20px;
+        background-color: rgb(14, 133, 173);
+      }
+      form {
+      }
+      legend {
+        border: 5px solid;
+        border-radius: 10px;
+        background-color: rgb(194, 142, 142);
+        color: rgb(224, 213, 213);
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      td {
+        padding: 10px 30px;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 20px;
+      }
+      label {
+        font-size: 20px;
+        text-align: center;
+        padding: 5px;
+        color: red;
+      }
+      input,
+      select {
+        border: 5px solid;
+        border-radius: 15px;
+        font-size: 20px;
+        padding: 10px;
+        text-align: center;
+        background-color: rgb(100, 68, 68);
+      }
+      input[required] {
+        border: 5px solid;
+        border-color: red;
+      }
+      input[optional] {
+        border: 5px solid;
+        border-radius: 15px;
+        border-color: green;
+      }
+      input + p {
+        background-color: rgb(226, 218, 218);
+        width: 280px;
+        border: 5px solid;
+        border-radius: 15px;
+        display: none;
+        box-shadow: 5px 5px 40px rgb(0, 13, 255);
+      }
+      input:focus + p {
+        background: rgb(136, 98, 98);
+        display: inline-block;
+      }
+      img {
+        display: none;
+        height: 20px;
+        width: 15px;
+      }
+      input[type="email"]:focus:valid + p ~ img.valid {
+        display: inline;
+      }
+      input[type="email"]:focus:invalid + p ~ img.invalid {
+        display: inline;
+      }
+      input[type="radio"] {
+        height: 20px;
+        width: 20px;
+        box-shadow: 0px 0px 10px rgb(0, 255, 8);
+      }
+      input[type="reset"] {
+        /* margin-left: 650px; */
+        color: rgb(206, 150, 150);
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 15px;
+        padding: 10px 10px;
+      }
+      input[type="submit"] {
+        color: rgb(206, 150, 150);
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 15px;
+        cursor: pointer;
+      }
+      .lb{
+        margin-left: 750px;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 20px;
+      }
+      textarea{
+        width: 500px;
+        margin-left:750px;
+        height: 40px;
+        border: 5px solid;
+        border-radius: 15px;
+        background-color:aquamarine;
+        border-color: red;
+        box-shadow: 10px 30px 50px red;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Course Registation Form</h1>
+    <fieldset>
+      <legend>Personal_Details</legend>
+      <form>
+        <table>
+          <tr>
+            <td><label for="FirstName">FirstName</label></td>
+            <td>
+              <input type="text" placeholder="Enter Your Name" required />
+              <p>Enter your Name</p>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="SurName">SurName</label></td>
+            <td>
+              <input type="text" placeholder="Enter your SurName" required />
+              <p>Enter your surName</p>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="MobileNo">MobileNo</label></td>
+            <td>
+              <input type="text" placeholder="Enter Your MobileNo" required />
+              <p>Enter your mobile number</p>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="Email">Email</label></td>
+            <td>
+              <input type="email" placeholder="Enter Your Email" required />
+              <p>Enter your Email</p>
+              <img class="invalid" src="/Day6/image.png" alt="Invalid" />
+              <img
+                class="valid"
+                src="https://cdn-icons-png.flaticon.com/128/4315/4315445.png"
+                alt=""
+              />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="Password">Password</label></td>
+            <td>
+              <input type="text" placeholder="Entert Your Password" optional />
+              <p>Enter your Password</p>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="confirmPasswprd">confirmPassword</label></td>
+            <td>
+              <input type="text" placeholder="confirm Password" optional />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="DOB">DOB</label></td>
+            <td><input type="date" /></td>
+          </tr>
+          <tr>
+            <td><label for="Gender">Gender</label></td>
+            <td>
+              <input type="radio" name="gender" />
+              <label for="Male">Male</label>
+              <input type="radio" name="gender" />
+              <label for="Female">Female</label>
+              <input type="radio" name="gender" />
+              <label for="custom">custom</label>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="selectcountry">selectCountry</label></td>
+            <td>
+              <select>
+                <option>select the country</option>
+                <option>INDIA</option>
+                <option>USA</option>
+                <option>LONDON</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="Upload Picture">Upload Picture</label></td>
+            <td><input type="file" multiple /></td>
+          </tr>
+        </table>
+        <input type="reset" />
+        <input type="submit" />
+      </form>
+    </fieldset>
+    <label class="lb">Enter Your Details:</label><br>
+    <textarea rows="2" cols="10"></textarea>
+  </body>
+</html>
